@@ -23,11 +23,27 @@
     "schema",
     "README.md",
     "NOTICE.md",
-    "examples/generate.mjs"
+    "examples/generate.mjs",
+    "examples/demo.mjs"
   ],
   "scripts": {
     "test": "node --test",
-    "demo": "node examples/generate.mjs | node bin/simforge-evidence.mjs compare -"
+    "demo": "node examples/demo.mjs"
   },
-  "license": "UNLICENSED"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Defients/simforge-evidence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Defients/simforge-evidence/issues"
+  },
+  "homepage": "https://github.com/Defients/simforge-evidence#readme",
+  "keywords": [
+    "simulation",
+    "reproducibility",
+    "statistics",
+    "game-ai",
+    "paired-comparison"
+  ]
 }

@@ -10,13 +10,17 @@ jobs:
         node: [22, 24]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
         with:
           node-version: ${{ matrix.node }}
       - run: npm test
-
-
+      - run: npm run demo
+      - run: npm pack --dry-run
+      - name: Independent Python reference
+        run: python examples/chess-reference-check.py examples/evidence/chess-receipts.ndjson examples/evidence/chess-report.json
       - name: Verify actual external engine
         shell: bash
         run: |

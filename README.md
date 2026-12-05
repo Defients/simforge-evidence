@@ -1,16 +1,29 @@
 # SimForge Evidence
 
-**Private feasibility candidate · v0.1.0 · not published**
+**v0.1.0 · Early-stage research tooling · MIT**
+
+[![CI](https://github.com/Defients/simforge-evidence/actions/workflows/test.yml/badge.svg)](https://github.com/Defients/simforge-evidence/actions/workflows/test.yml)
 
 An offline, engine-independent evidence checker for two-seat game simulation experiments. It answers a narrower question than a game engine: can a set of declared match receipts support a seat-balanced comparison without silently counting reruns as new evidence?
 
-## From the source checkout (Node.js 22+)
+## Why use it?
+
+- Compare two game policies using both seat assignments, rather than confounding policy quality with seat advantage.
+- Detect repeated, conflicting, incomplete and provenance-insufficient match evidence before computing an estimate.
+- Produce deterministic, inspectable reports with explicit exclusions and uncertainty.
+- Integrate by emitting JSON receipts from your own simulator; no engine or runtime dependencies are required by the checker.
+
+## Quick start (Node.js 22 or 24)
+
+Clone this repository, then run:
 
 ```sh
 npm test
-node examples/generate.mjs | node bin/simforge-evidence.mjs compare -
+npm run demo
 node bin/simforge-evidence.mjs verify path/to/receipts.ndjson
 ```
+
+The deterministic demo emits 300 receipts (150 paired blocks) and recovers the known stronger toy policy. No installation or network access is needed for core tests. For local package use, run `npm pack` and install the resulting tarball into your own project; the npm registry is not a distribution channel for this version.
 
 The CLI accepts a JSON array or newline-delimited JSON. Reports are deterministic JSON; diagnostics go to standard error. Exit 0 means usable verification (or conditional directional result for compare), 2 means invalid input/evidence, and 3 means partial or inconclusive. A nonzero exit is intentional, not a crash.
 
@@ -39,18 +52,13 @@ The example generator is an original toy contest with a known first-seat bonus. 
 
 Engine, AI training, networking, rankings, real player data, raw replay ingestion, desktop workstation, hosted service, Python SDK, and multi-subject pooled comparisons.
 
-## Release gates
+## Project scope and maturity
 
-- Review owner rights and license (see NOTICE.md).
-- Validate a real external engine adapter and independent reference calculations (Phase II: local chess.js integration passed; independent adopter still needed).
-- Define receipt identity rigorously for that engine and test reproducibility.
-- Run clean-checkout CI on supported platforms and inspect package contents.
-- Approve public GitHub publication and package registry name/version before any upload.
-- Establish real downstream use; do not claim eligibility for any sponsorship program based on the existence of a project alone.
+SimForge Evidence is an independent, small-scope project maintained under Defients. It is not a game engine, a certification authority or an affiliated product of another similarly named project. The chess demonstration is a maintainer-authored integration, not a claim of independent adoption. See [qualification evidence](QUALIFICATION.md) and the [roadmap](ROADMAP.md).
 
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md) for the receipt contract and reproducibility requirements. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for licensing and external fixture provenance.
 
-
-## Phase II: actual external-engine example
+## Reproducible external-engine example
 
 The optional `examples/chess-study.mjs` adapter was exercised against the actual chess.js v0.13.4 release source. This deliberately pinned older release is an integration fixture, not a recommendation for new chess applications. Fetch the exact source independently (the engine is not included):
 
@@ -74,4 +82,3 @@ python examples/chess-reference-check.py examples/evidence/chess-receipts.ndjson
 ```
 
 The receipt comparison exits 3 because two matched blocks were capped before terminal resolution. A ply cap is an abort, never a draw. The 22 retained blocks give mean score 65/88 for mate-aware-v1, a conditional 95% Hoeffding interval of [0.449088, 1.0], and an inconclusive direction. This fixed, seeded endgame demonstration is not a representative chess-strength benchmark; independence/exclusion assumptions remain explicitly conditional. The input digest includes actual per-policy PRNG states, FEN, ply cap, engine source identity, and normalized adapter source identity.
-

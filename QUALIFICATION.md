@@ -32,3 +32,9 @@ Local release-candidate checks passed on Windows. Public distribution awaits the
 - Reviewed npm payload: package.json, README.md, NOTICE.md, bin/simforge-evidence.mjs, src/index.mjs, src/index.d.ts, schema/receipt-v1.json and examples/generate.mjs. The external engine stays an independently fetched test input. Private game and workstation source, credentials and binaries fall outside this inventory.
 - The package remains private and UNLICENSED. MIT is the proposed public license. Ownership and permission to license the listed first-party files require owner confirmation. The public Windows installer is a separate artifact with its own notices.
 - Ubuntu CI is configured. This host has no Linux distribution installed. The next release decision can use the workflow results on a private repository before changing visibility.
+
+## Phase IV release preparation (December 4, 2026 ET)
+
+The initial private GitHub workflow [run 1](https://github.com/Defients/simforge-evidence/actions/runs/47457146128) passed all four Windows/Ubuntu and Node 22/24 combinations, including the actual external chess engine integration. The tree at commit `4ca0dc4e233ef50066d5e66d3633c2fe297c9988` matched the locally reviewed candidate byte-for-byte. This is historical evidence for that commit, not certification for later changes.
+
+This release-preparation revision updates licensing, documentation and the CI workflow. Its own CI run must pass before publication. npm registry publication remains disabled. There is no claim of independent downstream adoption or program eligibility.
