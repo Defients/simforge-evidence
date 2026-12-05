@@ -1,0 +1,33 @@
+{
+  "name": "simforge-evidence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline evidence validation for two-seat simulation studies",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./receipt-schema": "./schema/receipt-v1.json"
+  },
+  "bin": {
+    "simforge-evidence": "./bin/simforge-evidence.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "schema",
+    "README.md",
+    "NOTICE.md",
+    "examples/generate.mjs"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/generate.mjs | node bin/simforge-evidence.mjs compare -"
+  },
+  "license": "UNLICENSED"
+}

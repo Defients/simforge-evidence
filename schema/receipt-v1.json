@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SimForge evidence receipt v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "studyId",
+    "executionId",
+    "blockId",
+    "engineBuild",
+    "rulesBuild",
+    "design",
+    "seat1",
+    "seat2",
+    "inputId",
+    "outcome"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "studyId": {
+      "$ref": "#/$defs/id"
+    },
+    "executionId": {
+      "$ref": "#/$defs/id"
+    },
+    "blockId": {
+      "$ref": "#/$defs/id"
+    },
+    "engineBuild": {
+      "$ref": "#/$defs/id"
+    },
+    "rulesBuild": {
+      "$ref": "#/$defs/id"
+    },
+    "seat1": {
+      "$ref": "#/$defs/id"
+    },
+    "seat2": {
+      "$ref": "#/$defs/id"
+    },
+    "design": {
+      "enum": [
+        "matched-input",
+        "independent-inputs"
+      ]
+    },
+    "inputId": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "seat1",
+        "seat2",
+        "draw",
+        "abort"
+      ]
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:@/-]{0,127}$"
+    }
+  }
+}

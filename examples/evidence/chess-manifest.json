@@ -1,0 +1,19 @@
+{
+  "studyId": "chess-002d47e6a8232f61a428c6efdec984c2",
+  "engine": "chess.js-0.13.4:7df75c2c9cf234f7e0afdae7c30f472573dd0abab6a6c8c86f107ff166f9cade",
+  "sourceBlob": "97e2183c3ea78dd900a374a57769c53a760ec328",
+  "rulesBuild": "chess-adapter:06a96e9592e2f0cd7a61d66bbf6b9ccbec97e7500e1b01d553f86426399d8ae1:cap-80",
+  "seed": 42,
+  "blocks": 24,
+  "maxPlies": 80,
+  "positions": [
+    "7k/8/5KQ1/8/8/8/8/8 w - - 0 1",
+    "k7/8/1QK5/8/8/8/8/8 w - - 0 1"
+  ],
+  "subjects": [
+    "mate-aware-v1",
+    "random-v1"
+  ],
+  "receiptHash": "sha256:0fe4dd617a2e6e0cd4c3d868dd87e705383e3b56e3bb84bbf9a5e40004ba19d7",
+  "executionHash": "sha256:69233546eafed190a9f2d6adc685f3061207bba0b18740d2cff72036fce2df2d"
+}

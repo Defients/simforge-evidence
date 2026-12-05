@@ -1,0 +1,24 @@
+name: Test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: [22, 24]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+
+
+      - name: Verify actual external engine
+        shell: bash
+        run: |
+          curl --fail --location --silent --show-error --max-time 45 https://raw.githubusercontent.com/jhlywa/chess.js/v0.13.4/chess.js -o "$RUNNER_TEMP/chess.mjs"
+          SIMFORGE_CHESS_ENGINE="$RUNNER_TEMP/chess.mjs" node --test examples/chess-integration-check.mjs

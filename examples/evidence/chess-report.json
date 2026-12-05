@@ -1,0 +1,356 @@
+{
+  "reportVersion": 1,
+  "status": "partial",
+  "context": {
+    "studyId": "chess-002d47e6a8232f61a428c6efdec984c2",
+    "engineBuild": "chess.js-0.13.4:7df75c2c9cf234f7e0afdae7c30f472573dd0abab6a6c8c86f107ff166f9cade",
+    "rulesBuild": "chess-adapter:06a96e9592e2f0cd7a61d66bbf6b9ccbec97e7500e1b01d553f86426399d8ae1:cap-80",
+    "design": "matched-input",
+    "subjects": [
+      "mate-aware-v1",
+      "random-v1"
+    ]
+  },
+  "counts": {
+    "receivedExecutions": 48,
+    "uniqueValidExecutions": 48,
+    "duplicateExecutions": 0,
+    "repeatedLegExecutions": 0,
+    "blocks": {
+      "eligible": 22,
+      "repeated": 0,
+      "overlapping": 0,
+      "conflicting": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "unverified": 0,
+      "unresolved": 2
+    }
+  },
+  "issues": [],
+  "blocks": [
+    {
+      "blockId": "block-0",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-1",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-10",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-11",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-12",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-13",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-14",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-15",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-16",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-17",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-18",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-19",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-2",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-20",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-21",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-22",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-23",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-3",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-4",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-5",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-6",
+      "status": "unresolved",
+      "reason": "ABORTED_LEG",
+      "executions": 2
+    },
+    {
+      "blockId": "block-7",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    },
+    {
+      "blockId": "block-8",
+      "status": "unresolved",
+      "reason": "ABORTED_LEG",
+      "executions": 2
+    },
+    {
+      "blockId": "block-9",
+      "status": "eligible",
+      "reason": "VERIFIED_DECLARED_DESIGN",
+      "executions": 2
+    }
+  ],
+  "units": [
+    {
+      "blockId": "block-0",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-1",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-10",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-11",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-12",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-13",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "seat1"
+    },
+    {
+      "blockId": "block-14",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-15",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-16",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-17",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-18",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-19",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-2",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-20",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-21",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-22",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-23",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-3",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-4",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-5",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-7",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    },
+    {
+      "blockId": "block-9",
+      "seat1Subject": "mate-aware-v1",
+      "seat2Subject": "random-v1",
+      "abOutcome": "seat1",
+      "baOutcome": "draw"
+    }
+  ],
+  "limitation": "Validates declared evidence structure only; cannot establish authenticity, randomization, independence, or engine legality.",
+  "analysis": {
+    "unitCount": 22,
+    "subjectA": "mate-aware-v1",
+    "subjectB": "random-v1",
+    "estimand": "Mean subject-A score across equal-seat blocks (win=1, draw=0.5, loss=0); aborted blocks excluded.",
+    "mean": 0.7386363636363636,
+    "conditional95Interval": [
+      0.4490881475968232,
+      1
+    ],
+    "method": "Hoeffding bound; assumes independent identically distributed blocks",
+    "conditionalDirection": "inconclusive",
+    "excludedBlocksPresent": true,
+    "blockOutcomes": {
+      "aSweeps": 0,
+      "bSweeps": 0,
+      "seat1Sweeps": 1,
+      "seat2Sweeps": 0,
+      "drawContaining": 21
+    },
+    "interpretation": "Conditional on declared input provenance and independence; exclusions can bias the retained sample. Not causal proof or demonstrated equivalence."
+  }
+}
